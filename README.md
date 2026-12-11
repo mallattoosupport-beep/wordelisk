@@ -1,7 +1,7 @@
-# Wordelisk – GitHub Pages v2
+# Wordelisk – GitHub Pages V4
 
-1. Rozpakuj ZIP. Wgraj zawartość (index.html, style.css, foldery privacy, delete-data, en i README.md) do głównego katalogu repozytorium wordelisk. Zatwierdź nadpisanie istniejących plików.
-2. Dotychczasowe adresy PL pozostają bez zmian. Wersje EN są w /en/, /en/privacy/ i /en/delete-data/. Przełącznik języka działa bez JavaScript i zachowuje język podczas nawigacji.
-3. Przed finalną publikacją: w privacy/index.html zamień [IMIĘ I NAZWISKO], a w en/privacy/index.html zamień [FULL LEGAL NAME] na rzeczywiste imię i nazwisko administratora. Dodaj inne dane kontaktowe, jeśli są wymagane. Mallattoo i e-mail już wpisano.
-4. Zweryfikuj zgodność z faktyczną konfiguracją SDK, UMP, grupą docelową, retencją, transferami danych, usuwaniem zapisów i ewentualnymi kopiami zapasowymi. Dopiero wtedy usuń dopisek o projekcie w obu politykach.
+1. Rozpakuj ZIP. Wgraj wszystkie pliki i foldery do głównego katalogu repozytorium wordelisk, w tym NOWY plik wordelisk-v4.css. Nadpisz istniejące pliki. Nie wgrywaj dodatkowego folderu nadrzędnego.
+2. Po udanym wdrożeniu Pages sprawdź stronę w trybie incognito. Adresy wszystkich sześciu stron są bez zmian.
+3. Dane administratora uzupełniono w obu wersjach polityki prywatności. Przed publikacją potwierdź ich poprawność.
+4. Zweryfikuj zgodność polityki i instrukcji usuwania danych z faktyczną konfiguracją SDK, UMP, grupą docelową, retencją, transferami danych, usuwaniem zapisów i kopiami zapasowymi. Dopiero wtedy usuń dopisek o projekcie w obu politykach.
 5. Ustawienia Pages pozostają main / (root).
